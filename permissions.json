@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git worktree add:*)",
+      "Bash(git worktree remove:*)",
+      "Bash(git worktree list:*)",
+      "Bash(git -C:*)",
+      "Bash(yarn --cwd:*)",
+      "Bash(npm --prefix:*)",
+      "Bash(pnpm --dir:*)",
+      "Bash(pnpm -C:*)",
+      "Bash(gh -R:*)",
+      "Bash(gh repo view:*)"
+    ]
+  }
+}
